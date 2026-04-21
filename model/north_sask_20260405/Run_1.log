@@ -1,0 +1,34 @@
+NOTE 15301:  Began computing simulation run "Run 1" at time 05Apr2026, 23:10:15.
+NOTE 20364:  Found no parameter problems in meteorologic model "Default".
+NOTE 40049:  Found no parameter problems in basin model "North Saskatchewan River".
+NOTE 41089:  Routing parameters based on index flow 100.0 m3/s for reach "Segment 1": Delta t (sec) 3,600.0  Delta x (m) 6,011.5714
+NOTE 41102:  Index flow 100.0 (m3/s) for reach "Segment 1" translates to an index celerity of 1.69 (m/s).
+NOTE 41089:  Routing parameters based on index flow 100.0 m3/s for reach "Segment 2": Delta t (sec) 3,600.0  Delta x (m) 5,130.0000
+NOTE 41102:  Index flow 100.0 (m3/s) for reach "Segment 2" translates to an index celerity of 1.71 (m/s).
+NOTE 41089:  Routing parameters based on index flow 100.0 m3/s for reach "Segment 3": Delta t (sec) 3,600.0  Delta x (m) 5,251.0875
+NOTE 41102:  Index flow 100.0 (m3/s) for reach "Segment 3" translates to an index celerity of 1.52 (m/s).
+NOTE 41089:  Routing parameters based on index flow 10.0 m3/s for reach "Segment 4": Delta t (sec) 3,600.0  Delta x (m) 3,081.1001
+NOTE 41102:  Index flow 10.0 (m3/s) for reach "Segment 4" translates to an index celerity of 0.89 (m/s).
+NOTE 41089:  Routing parameters based on index flow 10.0 m3/s for reach "Segment 5": Delta t (sec) 3,600.0  Delta x (m) 2,804.7381
+NOTE 41102:  Index flow 10.0 (m3/s) for reach "Segment 5" translates to an index celerity of 0.98 (m/s).
+NOTE 41089:  Routing parameters based on index flow 10.0 m3/s for reach "Segment 6": Delta t (sec) 3,600.0  Delta x (m) 2,632.3968
+NOTE 41102:  Index flow 10.0 (m3/s) for reach "Segment 6" translates to an index celerity of 0.79 (m/s).
+NOTE 41089:  Routing parameters based on index flow 300.0 m3/s for reach "Segment 0 - Outlet": Delta t (sec) 1,200.0  Delta x (m) 2,361.0162
+NOTE 41102:  Index flow 300.0 (m3/s) for reach "Segment 0 - Outlet" translates to an index celerity of 2.25 (m/s).
+NOTE 15253:  Meteorologic model "Default" was not computed. No meteorology data required to compute selected elements in basin model "North Saskatchewan River".
+NOTE 41079:  Routing incremental distance for reach "Segment 1" is based on specified index flow 100 m3/s.  Calculated index flow from minimum (80.3) and maximum (128.1) inflow is 104 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 104 m3/s at reach "Segment 1" would have increased spatial steps from 14 to 24.
+NOTE 41079:  Routing incremental distance for reach "Segment 2" is based on specified index flow 100 m3/s.  Calculated index flow from minimum (11.3) and maximum (13.0) inflow is 12 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 12 m3/s at reach "Segment 2" would have increased spatial steps from 1 to 3.
+NOTE 41079:  Routing incremental distance for reach "Segment 3" is based on specified index flow 100 m3/s.  Calculated index flow from minimum (100.5) and maximum (129.1) inflow is 115 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 115 m3/s at reach "Segment 3" would have increased spatial steps from 8 to 13.
+NOTE 41079:  Routing incremental distance for reach "Segment 4" is based on specified index flow 10 m3/s.  Calculated index flow from minimum (18.0) and maximum (18.8) inflow is 18 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 18 m3/s at reach "Segment 4" would have increased spatial steps from 5 to 7.
+NOTE 41079:  Routing incremental distance for reach "Segment 5" is based on specified index flow 10 m3/s.  Calculated index flow from minimum (1.5) and maximum (1.7) inflow is 2 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 2 m3/s at reach "Segment 5" would have increased spatial steps from 4 to 12.
+NOTE 41079:  Routing incremental distance for reach "Segment 6" is based on specified index flow 10 m3/s.  Calculated index flow from minimum (19.6) and maximum (20.3) inflow is 20 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 20 m3/s at reach "Segment 6" would have increased spatial steps from 2 to 3.
+NOTE 41079:  Routing incremental distance for reach "Segment 0 - Outlet" is based on specified index flow 300 m3/s.  Calculated index flow from minimum (120.3) and maximum (146.3) inflow is 133 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 133 m3/s at reach "Segment 0 - Outlet" would have increased spatial steps from 1 to 2.
+NOTE 15302:  Finished computing simulation run "Run 1" at time 05Apr2026, 23:10:15.
+NOTE 15312:  The total runtime for this simulation is 00:00.

@@ -1,0 +1,52 @@
+{
+  "app_name": "bgc-hechms-routing",
+  "simulation_mode": false,
+  "artifacts_dir": "artifacts",
+  "retention_days": 7,
+  "timezone": "America/Denver",
+  "units": "metric",
+  "operational_window_hours": 720,
+  "forecast_horizon_hours": 48,
+  "max_data_age_hours": 6,
+  "expected_gauges": ["TAU001", "05DC006", "05DB006", "05DB002"],
+  "gauge_mappings": {
+    "TAU001": {
+      "hms_gauge_id": "TAU001",
+      "source_element": "Tau001-Source",
+      "dss_pathname": "//TAU001/FLOW//1HOUR/GAGE/"
+    },
+    "05DC006": {
+      "hms_gauge_id": "05DC006 Ram River",
+      "source_element": "05DC006-Source",
+      "dss_pathname": "//05DC006 Ram River/FLOW//1HOUR/GAGE/"
+    },
+    "05DB006": {
+      "hms_gauge_id": "05DB006 Clearwater River",
+      "source_element": "05DB006-Source",
+      "dss_pathname": "//05DB006 Clearwater River/FLOW//1HOUR/GAGE/"
+    },
+    "05DB002": {
+      "hms_gauge_id": "05DB002 Prairie Creek",
+      "source_element": "05DB002-Source",
+      "dss_pathname": "//05DB002 Prairie Creek/FLOW//1HOUR/GAGE/"
+    }
+  },
+  "hec_hms": {
+    "version": "4.12",
+    "project_path": "model/north_sask_20260420",
+    "project_file": "North_Saskatchewan_Validati.hms",
+    "basin_name": "North Saskatchewan River",
+    "run_name": "June 2025",
+    "executable": "C:\\Program Files\\HEC\\HEC-HMS\\4.12\\HEC-HMS.exe",
+    "command_template": "\"{executable}\" -s \"{script_file}\"",
+    "outlet": {
+      "element_name": "Outlet - RHM",
+      "gauge_id": "05DC001"
+    }
+  },
+  "alerts": {
+    "email_enabled": false,
+    "email_recipients": [],
+    "smtp_server": ""
+  }
+}

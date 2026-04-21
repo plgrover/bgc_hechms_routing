@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RunResults>
+  <RunName>Run 1</RunName>
+  <Description>Basin: North Saskatchewan River , Meteorology: Default  , Control: Run June 30 2012</Description>
+  <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+  <StartTime>29Jun2012, 24:00</StartTime>
+  <EndTime>30Jun2012, 23:00</EndTime>
+  <BasinElement name="Tau001-Source" type="Source">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Tau001-Source/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Tau001-Source/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="80.2700000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 13:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="128.0680000" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 02:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="8444032.2000000" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="101.6722917" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 1" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="Tau001-Source" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 1/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 1/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 1/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 1/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="80.2700000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 13:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="128.0680000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 02:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="8444032.2000000" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="101.6722917" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="88.6160000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="29Jun2012, 24:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="117.6519761" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 16:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="7967870.2790844" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="96.0077210" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="05DC006-Source" type="Source">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//05DC006-Source/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//05DC006-Source/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="11.3425000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 18:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="13.0475000" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 03:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="980257.5000000" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="11.8408333" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 2" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="05DC006-Source" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 2/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 2/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 2/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 2/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="11.3425000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 18:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="13.0475000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 03:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="980257.5000000" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="11.8408333" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="11.3566419" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 19:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="12.9098751" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 04:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="983793.5429813" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="11.8830924" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 3" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="Segment 1" />
+    <FlowLink upstreamName="Segment 2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 3/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 3/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 3/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 3/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="100.5438777" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 10:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="129.1420956" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 16:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="8951663.8220657" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="107.8908134" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="100.6053090" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 17:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="126.0184986" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="8504925.5975228" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="103.1645451" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="05DB006-Source" type="Source">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//05DB006-Source/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//05DB006-Source/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="18.0200000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 09:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="18.7870000" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 17:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="1523133.0000000" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="18.3950833" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 4" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="05DB006-Source" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 4/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 4/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 4/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 4/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="18.0200000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 09:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="18.7870000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 17:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="1523133.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="18.3950833" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="18.0265306" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 13:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="18.7703218" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 21:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="1520404.8564894" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="18.3709624" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="05DB002-Source" type="Source">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//05DB002-Source/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//05DB002-Source/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="1.4678000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 22:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="1.6800000" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="29Jun2012, 24:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="128199.4200000" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="1.5496125" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 5" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="05DB002-Source" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 5/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 5/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 5/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 5/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="1.4678000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 22:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="1.6800000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="29Jun2012, 24:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="128199.4200000" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="1.5496125" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="1.4908336" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="1.6800000" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="29Jun2012, 24:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="131655.0094239" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="1.5898439" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 6" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="Segment 4" />
+    <FlowLink upstreamName="Segment 5" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 6/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 6/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 6/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 6/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="19.5961735" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 13:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="20.2776550" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 21:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="1652059.8659134" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="19.9608063" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="19.6025918" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 15:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="20.2711968" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="1651188.7525327" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="19.9516725" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Segment 0 - Outlet" type="Reach">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <FlowLink upstreamName="Segment 3" />
+    <FlowLink upstreamName="Segment 6" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 0 - Outlet/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 0 - Outlet/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 0 - Outlet/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Flow Velocity" displayString="Flow Velocity" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Segment 0 - Outlet/FLOW-VELOCITY//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="120.2701989" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 16:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="146.2896953" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="10156114.3500555" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="123.1162176" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="120.2713244" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 16:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="143.6594970" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="10125564.7842300" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="122.7078389" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Outlet - RHM" type="Sink">
+    <ExecutionTime>06Apr2026, 03:10:15</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="" units="KM2" />
+    <ObservedFlowGage name="05DC001 N. Sask at RHM" />
+    <FlowLink upstreamName="Segment 0 - Outlet" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Outlet - RHM/FLOW//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Outlet - RHM/FLOW-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Observed Flow" displayString="Observed Flow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Outlet - RHM/FLOW-OBSERVED//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Residual Flow" displayString="Residual Flow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Outlet - RHM/FLOW-RESIDUAL//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Observed Flow" displayString="Cumulative Observed Flow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Outlet - RHM/FLOW-OBSERVED-CUMULATIVE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Run_1.dss</DssFileName>
+        <DssPathname>//Outlet - RHM/FLOW-COMBINE//1HOUR/RUN:Run 1/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="120.2713244" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30Jun2012, 16:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="143.6594970" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="10125564.7842300" units="M3" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="122.7078389" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="120.2713244" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30Jun2012, 16:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="143.6594970" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="30Jun2012, 23:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="10125564.7842300" units="M3" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="122.7078389" units="M3/S" />
+      <StatisticMeasure type="Observed Flow Minimum" displayString="Minimum Observed Flow" value="93.4750000" units="M3/S" />
+      <StatisticMeasure type="Observed Flow Minimum Time" displayString="Time of Minimum Observed Flow" value="30Jun2012, 06:00" />
+      <StatisticMeasure type="Observed Flow Maximum" displayString="Maximum Observed Flow" value="108.3300000" units="M3/S" />
+      <StatisticMeasure type="Observed Flow Maximum Time" displayString="Time of Maximum Observed Flow" value="30Jun2012, 12:00" />
+      <StatisticMeasure type="Observed Flow Volume" displayString="Observed Flow Volume" value="8299393.2000000" units="M3" />
+      <StatisticMeasure type="Observed Flow Average" displayString="Observed Flow Average" value="100.3327917" units="M3/S" />
+      <StatisticMeasure type="Observed Flow RMSE Stdev" displayString="Observed Flow RMSE Stdev" value="5.3759020" units="M3/S" />
+      <StatisticMeasure type="Observed Flow Nash Sutcliffe" displayString="Observed Flow Nash Sutcliffe" value="-27.9003223" units="" />
+      <StatisticMeasure type="Observed Flow Percent Bias" displayString="Observed Flow Percent Bias" value="22.3008319" units="" />
+      <StatisticMeasure type="Observed Flow Coefficient of Determination" displayString="Observed Flow Coefficient of Determination" value="0.0276758" units="" />
+    </Statistics>
+  </BasinElement>
+</RunResults>
+

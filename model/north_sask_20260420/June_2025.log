@@ -1,0 +1,32 @@
+NOTE 15301:  Began computing simulation run "June 2025" at time 14Apr2026, 23:12:10.
+NOTE 20364:  Found no parameter problems in meteorologic model "Default".
+NOTE 40049:  Found no parameter problems in basin model "North Saskatchewan River".
+NOTE 41089:  Routing parameters based on index flow 100.0 m3/s for reach "Segment 1": Delta t (sec) 3,600.0  Delta x (m) 7,651.0909
+NOTE 41102:  Index flow 100.0 (m3/s) for reach "Segment 1" translates to an index celerity of 2.15 (m/s).
+NOTE 41089:  Routing parameters based on index flow 100.0 m3/s for reach "Segment 2": Delta t (sec) 1,800.0  Delta x (m) 5,130.0000
+NOTE 41102:  Index flow 100.0 (m3/s) for reach "Segment 2" translates to an index celerity of 2.96 (m/s).
+NOTE 41089:  Routing parameters based on index flow 100.0 m3/s for reach "Segment 3": Delta t (sec) 3,600.0  Delta x (m) 6,001.2429
+NOTE 41102:  Index flow 100.0 (m3/s) for reach "Segment 3" translates to an index celerity of 1.94 (m/s).
+NOTE 41089:  Routing parameters based on index flow 10.0 m3/s for reach "Segment 4": Delta t (sec) 3,600.0  Delta x (m) 3,851.3752
+NOTE 41102:  Index flow 10.0 (m3/s) for reach "Segment 4" translates to an index celerity of 1.07 (m/s).
+NOTE 41089:  Routing parameters based on index flow 10.0 m3/s for reach "Segment 5": Delta t (sec) 3,600.0  Delta x (m) 3,739.6508
+NOTE 41102:  Index flow 10.0 (m3/s) for reach "Segment 5" translates to an index celerity of 1.36 (m/s).
+NOTE 41089:  Routing parameters based on index flow 10.0 m3/s for reach "Segment 6": Delta t (sec) 3,600.0  Delta x (m) 2,632.3968
+NOTE 41102:  Index flow 10.0 (m3/s) for reach "Segment 6" translates to an index celerity of 0.74 (m/s).
+NOTE 41089:  Routing parameters based on index flow 300.0 m3/s for reach "Segment 0 - Outlet": Delta t (sec) 900.0  Delta x (m) 2,361.0162
+NOTE 41102:  Index flow 300.0 (m3/s) for reach "Segment 0 - Outlet" translates to an index celerity of 2.67 (m/s).
+NOTE 15253:  Meteorologic model "Default" was not computed. No meteorology data required to compute selected elements in basin model "North Saskatchewan River".
+NOTE 41079:  Routing incremental distance for reach "Segment 1" is based on specified index flow 100 m3/s.  Calculated index flow from minimum (5.3) and maximum (170.7) inflow is 88 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 88 m3/s at reach "Segment 1" would have increased spatial steps from 11 to 22.
+NOTE 41079:  Routing incremental distance for reach "Segment 2" is based on specified index flow 100 m3/s.  Calculated index flow from minimum (12.3) and maximum (92.6) inflow is 52 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 52 m3/s at reach "Segment 2" would have increased spatial steps from 1 to 2.
+NOTE 41079:  Routing incremental distance for reach "Segment 3" is based on specified index flow 100 m3/s.  Calculated index flow from minimum (53.9) and maximum (235.6) inflow is 145 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 145 m3/s at reach "Segment 3" would have increased spatial steps from 7 to 10.
+NOTE 41079:  Routing incremental distance for reach "Segment 4" is based on specified index flow 10 m3/s.  Calculated index flow from minimum (21.4) and maximum (71.7) inflow is 47 m3/s.
+NOTE 41079:  Routing incremental distance for reach "Segment 5" is based on specified index flow 10 m3/s.  Calculated index flow from minimum (1.7) and maximum (31.7) inflow is 17 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 17 m3/s at reach "Segment 5" would have increased spatial steps from 3 to 4.
+NOTE 41079:  Routing incremental distance for reach "Segment 6" is based on specified index flow 10 m3/s.  Calculated index flow from minimum (23.5) and maximum (103.3) inflow is 63 m3/s.
+NOTE 41079:  Routing incremental distance for reach "Segment 0 - Outlet" is based on specified index flow 300 m3/s.  Calculated index flow from minimum (80.9) and maximum (332.6) inflow is 207 m3/s.
+WARNING 41084:  Applying the diffusivity criteria using index flow 207 m3/s at reach "Segment 0 - Outlet" would have increased spatial steps from 1 to 2.
+NOTE 15302:  Finished computing simulation run "June 2025" at time 14Apr2026, 23:12:11.
+NOTE 15312:  The total runtime for this simulation is 00:01.

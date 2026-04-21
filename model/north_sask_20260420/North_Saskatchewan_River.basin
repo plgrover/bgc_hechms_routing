@@ -1,0 +1,300 @@
+Basin: North Saskatchewan River
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:07:43
+     Version: 4.12
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Source: Tau001-Source
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 02:57:58
+     Canvas X: -1314818.1035750192
+     Canvas Y: 1593333.8721236875
+     From Canvas X: -1314818.1035750192
+     From Canvas Y: 1593333.8721236875
+     Downstream: Segment 1
+
+     Flow Method: GAGE_FLOW
+     Flow Gage: TAU001
+     End Flow Method:
+End:
+
+Reach: Segment 1
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:11:56
+     Canvas X: -1252455.4370060812
+     Canvas Y: 1586962.2853693245
+     From Canvas X: -1312008.0849094102
+     From Canvas Y: 1592338.3296775678
+     Downstream: Segment 3
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 84162
+     Energy Slope: 0.0021
+     Mannings n: 0.035
+     Bottom Width: 65
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 100
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Source: 05DC006-Source
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 02:57:46
+     Canvas X: -1256258.6774265068
+     Canvas Y: 1583274.5841963342
+     From Canvas X: -1256258.6774265068
+     From Canvas Y: 1583274.5841963342
+     Downstream: Segment 2
+
+     Flow Method: GAGE_FLOW
+     Flow Gage: 05DC006 Ram River
+     End Flow Method:
+End:
+
+Reach: Segment 2
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:12:06
+     Canvas X: -1252455.4370060812
+     Canvas Y: 1586962.2853693245
+     From Canvas X: -1255696.978644823
+     From Canvas Y: 1583983.3262664606
+     Downstream: Segment 3
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 5130
+     Energy Slope: 0.0055
+     Mannings n: 0.035
+     Bottom Width: 63
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 100
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Reach: Segment 3
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:17:51
+     Canvas X: -1223570.3114140006
+     Canvas Y: 1579300.6193899561
+     From Canvas X: -1252455.4370060812
+     From Canvas Y: 1586962.2853693245
+     Downstream: Segment 0 - Outlet
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 42008.7
+     Energy Slope: 0.0022
+     Mannings n: 0.035
+     Bottom Width: 95
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 100
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Source: 05DB006-Source
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:04:04
+     Canvas X: -1218645.7414362954
+     Canvas Y: 1565322.7995542374
+     From Canvas X: -1218645.7414362954
+     From Canvas Y: 1565322.7995542374
+     Downstream: Segment 4
+
+     Flow Method: GAGE_FLOW
+     Flow Gage: 05DB006 Clearwater River
+     End Flow Method:
+End:
+
+Reach: Segment 4
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:18:15
+     Canvas X: -1222525.7056611546
+     Canvas Y: 1574972.9669852983
+     From Canvas X: -1218894.4570917354
+     From Canvas Y: 1565869.9739962092
+     Downstream: Segment 6
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 15405.500653
+     Energy Slope: 0.0018
+     Mannings n: 0.035
+     Bottom Width: 35
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 10
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Source: 05DB002-Source
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:04:12
+     Canvas X: -1225822.3694393893
+     Canvas Y: 1567544.0522232666
+     From Canvas X: -1225822.3694393893
+     From Canvas Y: 1567544.0522232666
+     Downstream: Segment 5
+
+     Flow Method: GAGE_FLOW
+     Flow Gage: 05DB002 Prairie Creek
+     End Flow Method:
+End:
+
+Reach: Segment 5
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:18:38
+     Canvas X: -1222525.7056611546
+     Canvas Y: 1574972.9669852983
+     From Canvas X: -1224789.1589144443
+     From Canvas Y: 1568577.262748211
+     Downstream: Segment 6
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 11218.952325
+     Energy Slope: 0.0028
+     Mannings n: 0.035
+     Bottom Width: 25
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 10
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Reach: Segment 6
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:18:57
+     Canvas X: -1223570.3114140006
+     Canvas Y: 1579300.6193899561
+     From Canvas X: -1222525.7056611546
+     From Canvas Y: 1574972.9669852983
+     Downstream: Segment 0 - Outlet
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 5264.793678
+     Energy Slope: 0.0008
+     Mannings n: 0.035
+     Bottom Width: 50
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 10
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Reach: Segment 0 - Outlet
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:19:06
+     Canvas X: -1221978.5312191872
+     Canvas Y: 1581688.289682171
+     From Canvas X: -1223570.3114140006
+     From Canvas Y: 1579300.6193899561
+     Downstream: Outlet - RHM
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 2361.016221
+     Energy Slope: 0.0017
+     Mannings n: 0.035
+     Bottom Width: 95
+     Side Slope: 3
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 300
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Sink: Outlet - RHM
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:07:43
+     Canvas X: -1221978.5312191872
+     Canvas Y: 1581688.289682171
+     From Canvas X: -1221978.5312191872
+     From Canvas Y: 1581688.289682171
+     Observed Hydrograph Gage: 05DC001 N. Sask at RHM
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: C:\Users\pgrover\Documents\repos\Routing\data\north_saskatchewan_steam_network.shp
+          Layer:0
+          Display name: north_saskatchewan_steam_network.shp
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+          Properties Filename: maps\north_saskatchewan_steam_network3941220952026.gdr
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["North_America_Albers_Equal_Area_Conic",GEOGCS["NAD83",DATUM["North_American_Datum_1983",SPHEROID["GRS 1980",6378137,298.257222101,AUTHORITY["EPSG","7019"]],AUTHORITY["EPSG","6269"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Albers_Conic_Equal_Area"],PARAMETER["latitude_of_center",40],PARAMETER["longitude_of_center",-96],PARAMETER["standard_parallel_1",20],PARAMETER["standard_parallel_2",60],PARAMETER["false_easting",0],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+End:
+
+Basin Schematic Properties:
+     Last View N: 1592766.6200802687
+     Last View S: 1592461.1978273808
+     Last View W: -1265145.5904303514
+     Last View E: -1264272.580900638
+     Maximum View N: 1593333.8721236875
+     Maximum View S: 1565322.7995542374
+     Maximum View W: -1314818.1035750192
+     Maximum View E: -1218645.7414362954
+     Extent Method: Manual
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:

@@ -1,0 +1,116 @@
+Gage Manager: North Saskatchewan Validati
+     Version: 4.12
+     Filepath Separator: \
+End:
+
+Gage: TAU001
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:20:52
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Gage Type: Flow
+     Units: M3/S
+     Data Type: INST-VAL
+     Data Source Type: Manual Entry
+     Variant: Variant-1
+       Last Variant Modified Date: 4 April 2026
+       Last Variant Modified Time: 16:00:15
+       Default Variant: Yes
+       DSS File Name: North_Saskatchewan_Validati.dss
+       DSS Pathname: //TAU001/FLOW//1HOUR/GAGE/
+       Start Time: 30 June 2012, 00:00
+       End Time: 30 June 2012, 23:00
+       Start Time: 1 June 2016, 00:00
+       End Time: 30 June 2016, 23:00
+     End Variant: Variant-1
+End:
+
+Gage: 05DB002 Prairie Creek
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:18:51
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Gage Type: Flow
+     Units: M3/S
+     Data Type: INST-VAL
+     Data Source Type: Manual Entry
+     Variant: Variant-1
+       Last Variant Modified Date: 4 April 2026
+       Last Variant Modified Time: 16:00:15
+       Default Variant: Yes
+       DSS File Name: North_Saskatchewan_Validati.dss
+       DSS Pathname: //05DB002 Prairie Creek/FLOW//1HOUR/GAGE/
+       Start Time: 30 June 2012, 00:00
+       End Time: 30 June 2012, 23:00
+       Start Time: 1 June 2016, 00:00
+       End Time: 30 June 2016, 23:00
+     End Variant: Variant-1
+End:
+
+Gage: 05DB006 Clearwater River
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:22:13
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Gage Type: Flow
+     Units: M3/S
+     Data Type: INST-VAL
+     Data Source Type: Manual Entry
+     Variant: Variant-1
+       Last Variant Modified Date: 4 April 2026
+       Last Variant Modified Time: 16:00:15
+       Default Variant: Yes
+       DSS File Name: North_Saskatchewan_Validati.dss
+       DSS Pathname: //05DB006 Clearwater River/FLOW//1HOUR/GAGE/
+       Start Time: 30 June 2012, 00:00
+       End Time: 30 June 2012, 23:00
+       Start Time: 1 June 2016, 00:00
+       End Time: 30 June 2016, 23:00
+     End Variant: Variant-1
+End:
+
+Gage: 05DC001 N. Sask at RHM
+     Description: NORTH SASKATCHEWAN RIVER NEAR ROCKY MOUNTAIN HOUSE
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:25:11
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Gage Type: Flow
+     Units: M3/S
+     Data Type: INST-VAL
+     Data Source Type: Manual Entry
+     Variant: Variant-1
+       Last Variant Modified Date: 4 April 2026
+       Last Variant Modified Time: 16:00:15
+       Default Variant: Yes
+       DSS File Name: North_Saskatchewan_Validati.dss
+       DSS Pathname: //05DC001 N. Sask at RHM/FLOW//1HOUR/GAGE/
+       Start Time: 30 June 2012, 00:00
+       End Time: 30 June 2012, 23:00
+       Start Time: 1 June 2016, 00:00
+       End Time: 30 June 2016, 23:00
+     End Variant: Variant-1
+End:
+
+Gage: 05DC006 Ram River
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:24:05
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Gage Type: Flow
+     Units: M3/S
+     Data Type: INST-VAL
+     Data Source Type: Manual Entry
+     Variant: Variant-1
+       Last Variant Modified Date: 4 April 2026
+       Last Variant Modified Time: 16:00:15
+       Default Variant: Yes
+       DSS File Name: North_Saskatchewan_Validati.dss
+       DSS Pathname: //05DC006 Ram River/FLOW//1HOUR/GAGE/
+       Start Time: 30 June 2012, 00:00
+       End Time: 30 June 2012, 23:00
+       Start Time: 1 June 2016, 00:00
+       End Time: 30 June 2016, 23:00
+     End Variant: Variant-1
+End:
+

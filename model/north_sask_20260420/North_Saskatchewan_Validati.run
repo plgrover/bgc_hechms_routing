@@ -1,0 +1,54 @@
+Run: Run 1
+     Default Description: Yes
+     Log File: Run_1.log
+     DSS File: Run_1.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:10:22
+     Last Execution Date: 6 April 2026
+     Last Execution Time: 03:10:15
+     Basin: North Saskatchewan River
+     Precip: Default
+     Control: Run June 30 2012
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: June 2016
+     Default Description: Yes
+     Log File: June_2016.log
+     DSS File: June_2016.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 14 April 2026
+     Last Modified Time: 20:19:15
+     Last Execution Date: 14 April 2026
+     Last Execution Time: 20:19:12
+     Basin: North Saskatchewan River
+     Precip: Default
+     Control: Run June 2016
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: June 2025
+     Default Description: Yes
+     Log File: June_2025.log
+     DSS File: June_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 15 April 2026
+     Last Modified Time: 03:12:13
+     Last Execution Date: 15 April 2026
+     Last Execution Time: 03:12:10
+     Basin: North Saskatchewan River
+     Precip: Default
+     Control: Run June 2025
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

@@ -1,0 +1,37 @@
+Optimization Analysis: Optimization 1
+     Description: 
+     Version: 4.12
+     Log File: Optimization_1.log
+     DSS File: Optimization_1.dss
+     Last Modified Date: 15 April 2026
+     Last Modified Time: 03:19:26
+
+     Basin Model Name: North Saskatchewan River
+     Met Model Name: Default
+
+     Time Zone GMT Offset: -18000000
+     Time Interval: 60
+     Time-Series Output: Save All
+
+     Goal Type: Minimize
+     Target Element Name: Outlet - RHM
+     Objective Type: Flow Error
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+
+Search Method: Simplex
+     Search Tolerance: 0.01
+     Tolerance Modified Date: 15 April 2026
+     Tolerance Modified Time: 03:19:26
+     Maximum Iterations: 100
+     Maximum Iterations Modified Date: 15 April 2026
+     Maximum Iterations Modified Time: 03:19:26
+     Tolerance Type: Absolute
+End Search Method: 
+
+Objective Function: RMS Error
+     Data Transformation: None
+     Percent Missing Allowed: 
+End Objective Function:
+
+End Optimization Analysis: Optimization 1

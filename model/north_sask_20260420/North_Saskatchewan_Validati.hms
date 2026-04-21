@@ -1,0 +1,37 @@
+Project: North Saskatchewan Validati
+     Description: Model for validating riverine flows in the North Saskatchewan River
+     Version: 4.12
+     Filepath Separator: \
+     DSS File Name: North_Saskatchewan_Validati.dss
+     Time Zone ID: America/Toronto
+End:
+
+Precipitation: Default
+     Filename: Default_.met
+     Description: 
+     Last Modified Date: 6 April 2026
+     Last Modified Time: 03:10
+End:
+
+Basin: North Saskatchewan River
+     Filename: North_Saskatchewan_River.basin
+     Description: 
+     Last Modified Date: 21 April 2026
+     Last Modified Time: 02:07:05
+End:
+
+Control: Run June 2016
+     FileName: Run_June_2016.control
+     Description: 
+End:
+
+Control: Run June 2025
+     FileName: Run_June_2025.control
+     Description: 
+End:
+
+Control: Run June 30 2012
+     FileName: Run_June_30_2012.control
+     Description: June 30 2012
+End:
+
